@@ -419,7 +419,7 @@ http://hwottcdn.ln.chinamobile.com/PLTV/88888888/224/3221227744/index.m3u8
 http://hwottcdn.ln.chinamobile.com/PLTV/88888888/224/3221227542/index.m3u8
 #EXTINF:-1 tvg-id="9999" tvg-name="咪咕视频" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/lnitv/tvg/refs/heads/main/zhizhenshijie.png" group-title="超清专区" x-tvg-stream-name="线路1",至臻视界-4K
 http://hwottcdn.ln.chinamobile.com/PLTV/88888888/224/3221227393/index.m3u8
-#EXTINF:-1 tvg-id="9999" tvg-name="咪咕视频" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/lnitv/tvg/refs/heads/main/mishijie.png" group-title="超清专区" x-tvg-stream-name="线路1",咪视界-4K
+#EXTINF:-1 tvg-id="9999" tvg-name="咪咕视频" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/lnitv/tvg/refs/heads/main/mishijie4k.png" group-title="超清专区" x-tvg-stream-name="线路1",咪视界-4K
 http://hwottcdn.ln.chinamobile.com/PLTV/88888888/224/3221227311/index.m3u8
 #EXTINF:-1 tvg-id="9999" tvg-name="优购物" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/lnitv/tvg/refs/heads/main/yougouwu.png" group-title="购物频道" x-tvg-stream-name="线路1",优购物
 http://hwottcdn.ln.chinamobile.com/PLTV/88888888/224/3221227578/index.m3u8
