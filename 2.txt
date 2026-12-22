@@ -143,7 +143,7 @@ http://hwottcdn.ln.chinamobile.com/PLTV/88888888/224/3221227645/index.m3u8
 #EXTINF:-1 tvg-id="279" tvg-name="辽宁生活" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/lnitv/tvg/refs/heads/main/liaoningshenghuo.png" group-title="辽宁地方" x-tvg-stream-name="线路1|线路2",辽宁生活
 http://hwottcdn.ln.chinamobile.com/PLTV/88888888/224/3221227657/index.m3u8
 http://hwottcdn.ln.chinamobile.com/PLTV/88888888/224/3221227560/index.m3u8
-#EXTINF:-1 tvg-id="9999" tvg-name="辽宁宜佳购物" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/lnitv/tvg/refs/heads/main/liaoning.png" group-title="辽宁地方" x-tvg-stream-name="线路1|线路2",辽宁宜佳购物
+#EXTINF:-1 tvg-id="9999" tvg-name="辽宁宜佳购物" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/lnitv/tvg/refs/heads/main/liaoningyijiagouwu.png" group-title="辽宁地方" x-tvg-stream-name="线路1|线路2",辽宁宜佳购物
 http://hwottcdn.ln.chinamobile.com/PLTV/88888888/224/3221227572/index.m3u8
 http://hwottcdn.ln.chinamobile.com/PLTV/88888888/224/3221227557/index.m3u8
 #EXTINF:-1 tvg-id="86" tvg-name="辽宁卫视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/lnitv/tvg/refs/heads/main/liaoningweishi.png" group-title="卫视频道" x-tvg-stream-name="线路1|线路2|线路3|线路4|线路5|线路6|线路7|线路8",辽宁卫视
